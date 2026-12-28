@@ -77,3 +77,15 @@ Normal home computers last five to ten years. AI data centers replace specialize
 ## Why angrily posting on Facebook will not stop it
 
 Venting on Facebook or X does not cancel a single building permit. Social media feeds reward outrage because angry users stay on the app longer and see more ads. You end up stressed, and the data center still gets built. If you want to push back in a way that works, attend local utility rate hearings, ask local officials to make tax break deals public, and support open software that runs locally on hardware you own.
+
+---
+
+# Jobs, hype, and feeling left behind
+
+If you work in an office or in tech, social media can make it look like everyone else replaced their entire job with AI last week. Public economic data shows adoption is much slower and more ordinary.
+
+According to the U.S. Census Bureau Business Trends and Outlook Survey [https://www.census.gov/library/stories/2026/05/ai-use-businesses.html] and analysis from the Yale Budget Lab [https://budgetlab.yale.edu/research/rapid-adoption-ai-firms], around a quarter of U.S. businesses actively use AI tools, and most of that use sits inside large corporations rather than small workplaces.
+
+Companies are also mostly using AI to help existing workers instead of firing them. A National Bureau of Economic Research study of Census microdata [https://www.nber.org/papers/w35141] found that roughly 66% of adopting firms use AI for task assistance, while only about 2% reported direct AI-linked layoffs. A separate NBER executive survey across the U.S., UK, Australia, and Germany [https://www.nber.org/digest/202605/global-evidence-business-use-ai] found that over 90% of senior executives reported no net job cuts from AI.
+
+You do not need to chase a new AI app every week to keep your career safe. Knowing the fundamentals of your job still matters far more than memorizing the latest prompt trick. If you are curious, try a free or local tool on a small task you already know well. Seeing where it gets things wrong removes most of the mystery in ten minutes.
