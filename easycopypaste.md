@@ -35,3 +35,17 @@ In the Verizon Data Breach Investigations Report [https://www.verizon.com/about/
 Government and security groups see AI mostly as a speed boost on old tricks. The New Zealand NCSC 2026 Cyber Threat Report [https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/] notes that criminals use language models to write cleaner scam emails and automate basic research, while routine password theft and fraud remain the bulk of reported incidents.
 
 Google Cloud's 2026 AI Risk and Resilience report [https://cloud.google.com/security/resources/ai-risk-and-resilience-2026] documents early cases of AI-assisted bug hunting and automated tools, so large corporate networks do face new pressure. For everyday people, the attacks hitting your inbox and phone are still the same password theft and social engineering scams that have existed for twenty years.
+
+---
+
+# How to protect yourself
+
+You do not need special AI security software to stay safe online. The U.S. Cybersecurity and Infrastructure Security Agency Secure Our World guide [https://www.cisa.gov/secure-our-world] focuses on four basic habits that block the vast majority of account break-ins and scams.
+
+Use a password manager so every website gets a different password. If one website leaks your password, criminals cannot use it to log into your email or bank. You only have to remember one master password to unlock the list.
+
+Turn on two-step verification, also called multi-factor authentication, on your email, bank, and social media accounts. Even if a scammer steals your password, they still cannot get in without the extra code from your phone or authenticator app.
+
+Turn on automatic updates for your phone, computer, and web browser. Software updates close security holes before attackers can use them. When your device asks to restart for an update, let it finish instead of putting it off for weeks.
+
+Slow down when a message, email, or phone call sounds urgent. Scammers use AI to make fake emails look polite and to mimic voices, so never read a login code out loud or send money because someone sounded panicked. Hang up and call the person or bank back using a number you already trust.
