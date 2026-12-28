@@ -23,3 +23,15 @@ When executives from giant AI companies warn the public that their software migh
 Big labs also use fear to shape laws in their favor. During the May 2023 U.S. Senate Judiciary hearing on AI oversight [https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence], OpenAI asked lawmakers to create a federal licensing agency for large AI models. Expensive licensing rules and mandatory audits are easy for multi-billion-dollar corporations to pay for, while small startups and free open-weight projects cannot afford them.
 
 News outlets and social media feeds pile on for a simpler reason. Calm explanations rarely go viral. Outrage and panic keep people scrolling, clicking, and watching ads, so the loudest doom posts always rise to the top of your feed.
+
+---
+
+# Why the hacks and attacks aren't as scary as they say they are
+
+A common claim is that AI has turned every scammer into a movie hacker who can break into any phone or computer at will. Real incident data tells a much quieter story.
+
+In the Verizon Data Breach Investigations Report [https://www.verizon.com/about/news/2025-data-breach-investigations-report], around 60% of breaches still involve ordinary human mistakes, such as stolen passwords and fake login emails. Attackers keep winning for the same old reasons. People reuse passwords across websites, and companies leave known software bugs unpatched for weeks.
+
+Government and security groups see AI mostly as a speed boost on old tricks. The New Zealand NCSC 2026 Cyber Threat Report [https://www.ncsc.govt.nz/insights-and-research/cyber-threat-reports/cyber-threat-report-2026/] notes that criminals use language models to write cleaner scam emails and automate basic research, while routine password theft and fraud remain the bulk of reported incidents.
+
+Google Cloud's 2026 AI Risk and Resilience report [https://cloud.google.com/security/resources/ai-risk-and-resilience-2026] documents early cases of AI-assisted bug hunting and automated tools, so large corporate networks do face new pressure. For everyday people, the attacks hitting your inbox and phone are still the same password theft and social engineering scams that have existed for twenty years.
