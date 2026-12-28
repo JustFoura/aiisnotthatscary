@@ -49,3 +49,31 @@ Turn on two-step verification, also called multi-factor authentication, on your 
 Turn on automatic updates for your phone, computer, and web browser. Software updates close security holes before attackers can use them. When your device asks to restart for an update, let it finish instead of putting it off for weeks.
 
 Slow down when a message, email, or phone call sounds urgent. Scammers use AI to make fake emails look polite and to mimic voices, so never read a login code out loud or send money because someone sounded panicked. Hang up and call the person or bank back using a number you already trust.
+
+---
+
+# How to hate AI data centers whilst not looking like an idiot
+
+Most online anger about AI data centers focuses on electricity and water claims that lump every server building together. Only a handful of giant hyperscale campuses drive the extreme power and water headlines. The International Energy Agency [https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai] estimates all data centers worldwide use about 1.5% of global electricity, and the Lawrence Berkeley National Laboratory 2024 report [https://eta.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report] puts U.S. data centers at 4.4% of national electricity. Newer high-density AI racks also often use closed-loop liquid cooling, which recycles fluid inside sealed pipes instead of constantly evaporating local drinking water.
+
+If you want to criticize AI data centers, focus on the measurable problems they actually cause.
+
+## 1. They drive up hardware prices for regular buyers and gamers
+
+AI server chips rely on High Bandwidth Memory, which uses roughly three to four times more silicon wafer area per gigabyte than regular PC memory. Because three companies manufacture almost all global memory, shifting factory lines to high-margin AI servers triggered the 2025 to 2026 global memory supply shortage [https://en.wikipedia.org/wiki/2025%E2%80%93present_global_memory_supply_shortage]. As PCMag reported [https://au.pcmag.com/components/114292/pricier-smartphones-laptops-and-other-gadgets-in-2026-blame-nvidia], that squeeze pushed up prices on consumer RAM kits, graphics cards, laptops, and phones for everyday buyers.
+
+## 2. Concentrating compute in a few hands creates gatekeepers
+
+When a few giant corporations or governments own the hardware that runs modern AI, they control pricing, access, censorship, and logging. Private, distributed ownership, including people running open-weight models on their own computers, prevents a single company or state from acting as the gatekeeper.
+
+## 3. Local residents often pay for hidden grid upgrades
+
+When a giant data center connects to a local power grid, utilities build new substations and power lines to feed it. A Harvard Law School Electricity Law Initiative report [https://eelp.law.harvard.edu/2025/03/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-techs-power/] found that investor-owned utilities often spread those grid upgrade costs onto ordinary household electric bills, while the data center power contracts stay hidden behind non-disclosure agreements and local tax breaks.
+
+## 4. Short chip lifespans create heavy electronic waste
+
+Normal home computers last five to ten years. AI data centers replace specialized chips every few years to chase efficiency per watt. A 2024 study in Nature Computational Science [https://www.nature.com/articles/s43588-024-00712-6] projected that generative AI hardware turnover could create 1.2 million to 5.0 million metric tonnes of cumulative electronic waste by 2030.
+
+## Why angrily posting on Facebook will not stop it
+
+Venting on Facebook or X does not cancel a single building permit. Social media feeds reward outrage because angry users stay on the app longer and see more ads. You end up stressed, and the data center still gets built. If you want to push back in a way that works, attend local utility rate hearings, ask local officials to make tax break deals public, and support open software that runs locally on hardware you own.
