@@ -1,0 +1,12 @@
+# Local agent instructions and dev specs (excluded from public repo)
+AGENTS.md
+SPEC.md
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

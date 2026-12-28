@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ai is not that scary</title>
+  <meta name="description" content="Plain, sourced explanations about AI, cyberattacks, data centers, and jobs without corporate hype or panic.">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button
+    type="button"
+    id="theme-toggle"
+    class="theme-toggle"
+    aria-label="Switch to light mode"
+    aria-pressed="false"
+    title="Switch to light mode"
+  >
+    <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2"></path>
+      <path d="M12 20v2"></path>
+      <path d="M4.93 4.93l1.41 1.41"></path>
+      <path d="M17.66 17.66l1.41 1.41"></path>
+      <path d="M2 12h2"></path>
+      <path d="M20 12h2"></path>
+      <path d="M6.34 17.66l-1.41 1.41"></path>
+      <path d="M19.07 4.93l-1.41 1.41"></path>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </svg>
+  </button>
+
+  <aside class="scroll-rail" id="scroll-rail" aria-label="Page section progress">
+    <div class="scroll-track" id="scroll-track">
+      <div class="scroll-thumb" id="scroll-thumb"></div>
+      <div class="scroll-markers" id="scroll-markers"></div>
+    </div>
+  </aside>
+
+  <main class="page">
+    <header class="hero" id="top">
+      <h1>ai is not that scary</h1>
+      <p class="hero-credit">created by justfoura @ <a href="https://justfoura.dev" target="_blank" rel="noopener noreferrer">justfoura.dev</a></p>
+    </header>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

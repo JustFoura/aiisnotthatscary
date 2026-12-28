@@ -1,0 +1,514 @@
+:root {
+  --bg: #000000;
+  --fg: #ffffff;
+  --fg-soft: #d9d9d9;
+  --fg-muted: #8a8a8a;
+  --border: #262626;
+  --border-strong: #4a4a4a;
+  --link-underline: #666666;
+  --link-hover-blue: #60a5fa;
+  --link-hover-bg: #07111f;
+  --rail-track: #242424;
+  --rail-marker: #525252;
+  --rail-active: #ffffff;
+  --tooltip-bg: #111111;
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --fg: #111111;
+  --fg-soft: #262626;
+  --fg-muted: #595959;
+  --border: #d4d4d4;
+  --border-strong: #999999;
+  --link-underline: #8c8c8c;
+  --link-hover-blue: #2563eb;
+  --link-hover-bg: #eff6ff;
+  --rail-track: #e0e0e0;
+  --rail-marker: #9a9a9a;
+  --rail-active: #111111;
+  --tooltip-bg: #f5f5f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+html.has-custom-rail {
+  scrollbar-width: none;
+}
+
+html.has-custom-rail::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  min-height: 100vh;
+}
+
+.page {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(3.5rem, 8vw, 5.5rem) clamp(2.25rem, 5vw, 3.25rem) 5rem clamp(1.25rem, 4vw, 2.25rem);
+}
+
+/* Fixed top-right theme switcher */
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 50;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  color: var(--fg);
+  border-color: var(--border-strong);
+  outline: none;
+}
+
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+/* Hero */
+.hero {
+  text-align: left;
+  margin-bottom: 2.25rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.45rem 0;
+  font-size: clamp(2.15rem, 5.2vw, 3.35rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+  text-align: left;
+}
+
+.hero-credit {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84rem;
+  color: var(--fg-muted);
+}
+
+.hero-credit a {
+  color: var(--fg-muted);
+  text-decoration-color: var(--border-strong);
+}
+
+.hero-credit a:hover,
+.hero-credit a:focus-visible {
+  color: var(--link-hover-blue);
+  outline: 1px solid var(--link-hover-blue);
+  outline-offset: 2px;
+  border-radius: 3px;
+  text-decoration-color: transparent;
+}
+
+/* Sections */
+.card {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 1.75rem;
+  background: var(--bg);
+  scroll-margin-top: 24px;
+}
+
+.card:last-child {
+  margin-bottom: 0;
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  padding: 0.55rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+  color: var(--fg-muted);
+}
+
+.card-dates {
+  color: var(--fg-muted);
+}
+
+.copy-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0.1rem 0.25rem;
+  margin: -0.1rem -0.25rem;
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--fg-muted);
+  cursor: pointer;
+  border-radius: 3px;
+  transition: color 0.15s ease, outline-color 0.15s ease;
+}
+
+.copy-btn:hover,
+.copy-btn:focus-visible {
+  color: var(--fg);
+  outline: 1px solid var(--border-strong);
+  outline-offset: 2px;
+}
+
+.copy-btn.is-copied {
+  color: var(--link-hover-blue);
+}
+
+.card-body {
+  padding: 1.35rem 1.25rem 1.5rem 1.25rem;
+}
+
+.card h2 {
+  margin: 0 0 0.95rem 0;
+  font-size: clamp(1.22rem, 2.5vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--fg);
+}
+
+.card h3 {
+  margin: 1.35rem 0 0.45rem 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--fg);
+}
+
+.card p {
+  margin: 0 0 0.95rem 0;
+  color: var(--fg-soft);
+  font-size: 0.98rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.plain-list {
+  margin: 0.75rem 0 0.95rem 0;
+  padding-left: 1.25rem;
+  color: var(--fg-soft);
+  font-size: 0.98rem;
+}
+
+.plain-list:last-child {
+  margin-bottom: 0;
+}
+
+.plain-list li {
+  margin-bottom: 0.65rem;
+}
+
+.plain-list li:last-child {
+  margin-bottom: 0;
+}
+
+.plain-list strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+/* Inline links and vertical hover flip */
+a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--link-hover-blue);
+  text-decoration-color: transparent;
+  outline: 1px solid var(--link-hover-blue);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+a.flip-link {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+  perspective: 700px;
+  text-decoration: none;
+}
+
+a.flip-link:hover,
+a.flip-link:focus-visible {
+  z-index: 25;
+  outline: none;
+}
+
+.flip-link-inner {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+a.flip-link:hover .flip-link-inner,
+a.flip-link:focus-visible .flip-link-inner {
+  transform: rotateX(180deg);
+}
+
+.flip-link-front {
+  display: inline;
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-link-back {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  min-width: 100%;
+  max-width: min(86vw, 620px);
+  transform: translateY(-50%) rotateX(180deg);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8em;
+  line-height: 1.45;
+  color: var(--link-hover-blue);
+  background: var(--link-hover-bg);
+  border: 1px solid var(--link-hover-blue);
+  border-radius: 3px;
+  padding: 1px 6px;
+  pointer-events: none;
+}
+
+a.flip-link.flip-align-right .flip-link-back {
+  left: auto;
+  right: 0;
+}
+
+/* Custom stylized scrollbar with section markers */
+.scroll-rail {
+  position: fixed;
+  top: 64px;
+  bottom: 24px;
+  right: 21px;
+  width: 24px;
+  z-index: 40;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html.has-custom-rail .scroll-rail {
+  display: flex;
+}
+
+.scroll-track {
+  position: relative;
+  width: 2px;
+  height: 100%;
+  background: var(--rail-track);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+/* Wider invisible hit target for easy dragging/clicking */
+.scroll-track::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -10px;
+  right: -10px;
+}
+
+.scroll-thumb {
+  position: absolute;
+  left: -1px;
+  width: 4px;
+  min-height: 24px;
+  background: var(--rail-active);
+  border-radius: 2px;
+  top: 0;
+  cursor: grab;
+  transition: width 0.12s ease, left 0.12s ease;
+}
+
+.scroll-thumb.dragging {
+  cursor: grabbing;
+  width: 6px;
+  left: -2px;
+}
+
+.scroll-markers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.scroll-marker {
+  position: absolute;
+  right: -4px;
+  width: 10px;
+  height: 14px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.scroll-marker::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 2px;
+  background: var(--rail-marker);
+  border-radius: 1px;
+  transition: width 0.15s ease, background-color 0.15s ease;
+}
+
+.scroll-marker.is-active::after {
+  width: 12px;
+  background: var(--rail-active);
+}
+
+.scroll-marker:hover::after,
+.scroll-marker:focus-visible::after {
+  width: 14px;
+  background: var(--rail-active);
+}
+
+.scroll-marker:focus-visible {
+  outline: none;
+}
+
+.scroll-marker-label {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  color: var(--fg);
+  background: var(--tooltip-bg);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 2px 7px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.14s ease;
+}
+
+.scroll-marker:hover .scroll-marker-label,
+.scroll-marker:focus-visible .scroll-marker-label {
+  opacity: 1;
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  .page {
+    padding: 3.75rem 2.6rem 3.5rem 1rem;
+  }
+
+  .theme-toggle {
+    top: 12px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .scroll-rail {
+    top: 56px;
+    bottom: 18px;
+    right: 17px;
+    width: 18px;
+  }
+
+  .scroll-marker-label {
+    display: none;
+  }
+
+  .card-meta {
+    padding: 0.5rem 0.95rem;
+    font-size: 0.72rem;
+  }
+
+  .card-body {
+    padding: 1.15rem 0.95rem 1.25rem 0.95rem;
+  }
+
+  .flip-link-back {
+    max-width: 82vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .flip-link-inner {
+    transition-duration: 0.01s;
+  }
+}
