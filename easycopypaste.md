@@ -89,3 +89,13 @@ According to the U.S. Census Bureau Business Trends and Outlook Survey [https://
 Companies are also mostly using AI to help existing workers instead of firing them. A National Bureau of Economic Research study of Census microdata [https://www.nber.org/papers/w35141] found that roughly 66% of adopting firms use AI for task assistance, while only about 2% reported direct AI-linked layoffs. A separate NBER executive survey across the U.S., UK, Australia, and Germany [https://www.nber.org/digest/202605/global-evidence-business-use-ai] found that over 90% of senior executives reported no net job cuts from AI.
 
 You do not need to chase a new AI app every week to keep your career safe. Knowing the fundamentals of your job still matters far more than memorizing the latest prompt trick. If you are curious, try a free or local tool on a small task you already know well. Seeing where it gets things wrong removes most of the mystery in ten minutes.
+
+---
+
+# On an unrelated note, like my work?
+
+For inquiries, corrections, or questions about anything on this page, send an email to justfoura.dev@proton.me.
+
+I build local AI tools, utilities, and small web projects in my spare time. If you like my work here, you can check out my GitHub profile at [https://github.com/JustFoura], or read the source code and suggest edits in this site's repository at [https://github.com/JustFoura/aiisnotthatscary].
+
+You can also find my videos on YouTube [https://www.youtube.com/@justfoura], my models and experiments on Hugging Face [https://huggingface.co/JustFoura], and my community on Discord [https://discord.gg/eZDUF5xgYM]. A donation page and an X account are coming soon.
